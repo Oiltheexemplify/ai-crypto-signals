@@ -2,7 +2,7 @@
 
 A Windows app and Telegram bot that sends trading signals for crypto. It reads price, volume and order book data, runs a small local model and posts entries with take profit and stop loss. Every signal carries a confidence score so you can filter the weaker ones.
 
-[![Release](https://img.shields.io/github/v/release/nordbyte/ai-crypto-signals?color=2ea44f&label=release)](https://github.com/nordbyte/ai-crypto-signals/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Oiltheexemplify/ai-crypto-signals?color=2ea44f&label=release)](https://github.com/Oiltheexemplify/ai-crypto-signals/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/ai-crypto-signals/releases/latest)
 
