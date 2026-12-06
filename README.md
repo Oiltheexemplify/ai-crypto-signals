@@ -170,3 +170,4 @@ Yes. Add or remove coins in Settings. The model needs enough volume, so very sma
 MIT. See [LICENSE](LICENSE).
 
 Signals are informational. Crypto is volatile. Never risk more than you can lose.
+ 
